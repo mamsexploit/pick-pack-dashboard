@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.local
+
+.env
+.env.*
+!.env.example
+
+# Konfigurasi, artefak, dan data privat tidak masuk repository publik.
+private-data/
+uploads/
+*.zip
+*.xlsx
+*.xls
+src/accuracy/october.json
+
+cloudflared.exe
+*.log
